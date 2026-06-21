@@ -361,7 +361,9 @@ svg{
   margin-top: 48px;
 }
 
-/* Reflection & Life Verse — justified without mid-word hyphen breaks */
+/* Prose sections — justified without mid-word hyphen breaks */
+.first-section .section-text:not(.section-text--verse),
+.second-section .section-text:not(.section-text--center),
 .fourth-section .section-text:not(.section-text--center),
 .fifth-section .section-text:not(.section-text--center){
   hyphens: none;
@@ -530,7 +532,9 @@ svg{
     top: 160px;
   }
   .intro-text{
-    top: 38%;
+    top: 24%;
+    max-width: calc(100% - 48px);
+    text-align: center;
   }
   .hero-wrapper{
     width: calc(100% - 60px);
@@ -547,6 +551,13 @@ svg{
   .toggle-bar{
     top: 24px;
     right: 24px;
+  }
+}
+
+@media (max-width: 480px){
+  .intro-text{
+    top: 20%;
+    font-size: 14px;
   }
 }
 

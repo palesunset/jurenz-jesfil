@@ -135,7 +135,8 @@ export default class Preloader extends EventEmitter {
                         duration: 0.7,
                     })
                     .to(this.room.position, {
-                        z: -1,
+                        z: -0.8,
+                        y: -0.6,
                         ease: "power1.out",
                         duration: 0.7,
                     });
@@ -449,7 +450,7 @@ export default class Preloader extends EventEmitter {
         if (this.device === "desktop") {
             this.room.position.set(-1, 0, 0);
         } else {
-            this.room.position.set(0, 0, -1);
+            this.room.position.set(0, -0.6, -0.8);
         }
     }
 
